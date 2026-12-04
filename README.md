@@ -1,4 +1,4 @@
-# GSF Labs
+# GSF Labs: Reference implementations
 
 A community-driven, educational collection maintained by the
 [Green Software Foundation](https://greensoftware.foundation/),
